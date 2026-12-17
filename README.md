@@ -109,9 +109,7 @@ A collection of programming solutions demonstrating my practice in problem-solvi
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Prethksha&layout=compact&theme=tokyonight&hide_border=true)
 
-### Contribution Activity
 
-![GitHub Contributions](https://ghstats.dev/api/card?username=Prethksha)
 
 ---
 
