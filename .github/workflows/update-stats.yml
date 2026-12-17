@@ -1,0 +1,39 @@
+name: Update Profile Stats SVGs
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # Runs daily at 18:00 UTC (11:30 PM IST)
+  workflow_dispatch: # Lets you trigger it manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Generate stats SVGs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: Prethksha
+          LC_USERNAME: Prethksha
+        run: python scripts/generate_stats.py
+
+      - name: Commit and push SVG updates
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add assets/
+          git diff --staged --quiet || git commit -m "chore: update daily profile stats SVGs"
+          git push
