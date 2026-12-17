@@ -7,13 +7,15 @@
 
 Building intelligent applications, exploring emerging technologies, and turning ideas into practical solutions.
 
-## 🏆 Leadership & Community
+
+### 🏆 Leadership & Community
 
 - **President — Microsoft Learn Student Community (MLSC), MIT ADT University**
   Leading student community initiatives, encouraging peer learning, and supporting technology-focused activities.
 
 - **Contributor — GirlScript Summer of Code (GSSoC '26)**
   Contributing to open-source projects and collaborating with the developer community.
+  
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Prethksha)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prethksha-prem-kumar-a3518137a/)
