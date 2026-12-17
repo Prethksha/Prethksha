@@ -86,17 +86,37 @@ A collection of programming solutions demonstrating my practice in problem-solvi
 
 ## 📊 GitHub Statistics
 
+
+<!-- ========== DEVELOPER ANALYTICS ========== -->
+
+## 📊 Developer Analytics
+
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prethksha&show_icons=true&theme=tokyonight&hide_border=true" />
+### GitHub Overview
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prethksha&layout=compact&theme=tokyonight&hide_border=true" />
+[![GitHub Stats](https://gitshine.com/card/Prethksha?theme=tokyonight)](https://gitshine.com/stats/Prethksha)
 
-<br/>
+### Programming Languages
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prethksha&theme=tokyo-night&hide_border=true" />
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Prethksha&layout=compact&theme=tokyonight&hide_border=true)
+
+### Contribution Activity
+
+![GitHub Contributions](https://ghstats.dev/api/card?username=Prethksha)
+
+---
+
+### LeetCode Journey
+
+<a href="https://leetcode.com/u/Prethksha/">
+  <img src="https://img.shields.io/badge/LeetCode-View_My_Progress-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
 </div>
+
+<!-- ========== END ANALYTICS ========== -->
+
 
 ---
 
