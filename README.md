@@ -95,7 +95,6 @@ A collection of programming solutions demonstrating my practice in problem-solvi
 ---
 
 
-
 <!-- ========== DEVELOPER ANALYTICS ========== -->
 
 ## 📊 Developer Analytics
@@ -114,28 +113,17 @@ A collection of programming solutions demonstrating my practice in problem-solvi
 
 ![GitHub Contributions](https://ghstats.dev/api/card?username=Prethksha)
 
-
-<p align="center">
-  <a href="https://gitshine.com/stats/Prethksha">
-    <img src="https://gitshine.com/card/Prethksha?theme=tokyonight" alt="GitHub Stats" width="49%" />
-  </a>
-  <img src="./assets/languages-waffle.svg" alt="Top Languages" width="49%" />
-</p>
-
-
 ---
 
 ### LeetCode Journey
 
-<p align="center">
-  <img src="./assets/info-card.svg" alt="Profile Overview" width="49%" />
-  <a href="https://leetcode.com/u/Prethksha/">
-    <img src="./assets/leetcode-card.svg" alt="LeetCode Stats" width="49%" />
-  </a>
-</p>
-
+<a href="https://leetcode.com/u/Prethksha/">
+  <img src="https://img.shields.io/badge/LeetCode-View_My_Progress-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
 
 </div>
+
+
 
 <!-- ========== END ANALYTICS ========== -->
 
