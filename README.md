@@ -8,7 +8,7 @@
 Building intelligent applications, exploring emerging technologies, and turning ideas into practical solutions.
 
 
-### 🏆 Leadership & Community
+## 🏆 Leadership & Community
 
 - **President — Microsoft Learn Student Community (MLSC), MIT ADT University**
   Leading student community initiatives, encouraging peer learning, and supporting technology-focused activities.
