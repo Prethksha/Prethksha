@@ -84,7 +84,6 @@ A collection of programming solutions demonstrating my practice in problem-solvi
 
 ---
 
-## 📊 GitHub Statistics
 
 
 <!-- ========== DEVELOPER ANALYTICS ========== -->
@@ -118,17 +117,6 @@ A collection of programming solutions demonstrating my practice in problem-solvi
 <!-- ========== END ANALYTICS ========== -->
 
 
----
-
-## 🧩 LeetCode Journey
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/Visit_My_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Prethksha/)
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
